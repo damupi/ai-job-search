@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(job-application-assistant)",
+      "Bash(bun run:*)",
+      "Bash(python salary_lookup.py:*)",
+      "Bash(python3 salary_lookup.py:*)",
+      "Bash(python tools/verify_pdf.py:*)",
+      "Bash(python3 tools/verify_pdf.py:*)",
+      "Bash(pdftotext:*)",
+      "Bash(python tools/db.py:*)",
+      "Bash(python3 tools/db.py:*)"
+    ]
+  }
+}
