@@ -106,6 +106,15 @@ PROFILE.local.md
 .claude/skills/job-application-assistant/02-behavioral-profile.md
 cv/main_example.tex
 
+# Personalised skill files - /setup writes your calibration, templates, STAR
+# examples and writing style into these. Local-only; the tracked templates are
+# the *.example.md copies. On a fresh clone: copy each X.example.md to X.md.
+.claude/skills/job-application-assistant/03-writing-style.md
+.claude/skills/job-application-assistant/04-job-evaluation.md
+.claude/skills/job-application-assistant/05-cv-templates.md
+.claude/skills/job-application-assistant/06-cover-letter-templates.md
+.claude/skills/job-application-assistant/07-interview-prep.md
+
 # Gmail sync state (message IDs, subjects - personal data)
 gmail_sync/
 
