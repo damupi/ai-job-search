@@ -197,6 +197,14 @@ If you're outside Denmark, you can generate an equivalent search skill for your 
 
 ## 4. Run the setup interview
 
+First, create your local copies of the personalised skill files. They are gitignored so your profile data never reaches a public repository; the tracked `*.example.md` files are the templates:
+
+```bash
+cd .claude/skills/job-application-assistant
+for f in *.example.md; do [ -f "${f%.example.md}.md" ] || cp "$f" "${f%.example.md}.md"; done
+cd ../../..
+```
+
 Start Claude Code in the repository:
 
 ```bash
